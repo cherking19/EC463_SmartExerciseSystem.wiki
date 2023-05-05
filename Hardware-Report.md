@@ -35,11 +35,50 @@ PCB Schematic:
 In the enclosure, the battery will be placed adjacent to the PCB, with the charging port on the same side as the Arduino’s USB port. The battery’s dimensions are 48.5 mm × 26.5 mm × 17.5 mm, so the electronics will fit within a 52mm × 50mm × 30mm enclosure. The haptic motor can be taped along the inside of the enclosure after soldering the electronics. 
 
 
+## Enclosure
 
+## Power
 
+For our nodes, we  are using a rechargeable 9V-battery with 1300mAh of charge. Before selecting the battery capacity type, we tested the current draw using our protype circuit:
 
-Arduino code:
-In addition to library manager libraries: https://github.com/FemmeVerbeek/Arduino_LSM9DS1
+Current Draw for prototype:
+
+* when powered off but connected to battery: leakage current of 16-28 mA
+* when power on button held: 400mA
+* when device powered on and button released: 133-175mA (oscillating due to haptic motor)
+
+Power:
+* assuming a constant current of around 170mA,
+* 170mA*9V = 1.53 watts
+
+Charge time based on battery capacity: 
+* 1300mAh*9V / 1.53W = 7.64 hours
+
+## Arduino code:
+In addition to library manager libraries, you must incude: https://github.com/FemmeVerbeek/Arduino_LSM9DS1
 library manager libraries: Adafruit_AHRS, ArduinoBLE
 
+The Arduino code uses the Adafruit AHRS library to measure the on-board LSM9DS1 sensors and calculate 3-D orientation (yaw, pitch, and roll). This is then passed to the mobile app via bluetooth. In order to ensure the measurements' accuracy, we used the Arduino_LSMDS1 library's calibration tools, to configure the offsets for the accelerometer, gyroscope, and magnetometer. Throughout the desing process, we continually recalibrated the sensors, as the configuration of the electronics and enclosure had a great effect on the magnetif field measurements from the sensor. The calibration tools are included in the hardware folder, and a text file containing previous calibration results is included as well. 
+
 NOTE: In order to use the 5V pin, you must solder the VUSB pad
+
+## BOM
+| Item                    | Cost   | Quantity   | Total Cost |
+| ----------------------- | ------ | ---------- | ---------- |
+| Arduino Nano 33 BLE     | $31.00 | 10         | $310.00    |
+| 9V rechargable battery  | $5.50  | 4          | $21.99     |
+| Haptic vibration module | $2.00  | 10         | $20.00     |
+| Sensor Packgingg        | $2.50  | 10         | $25.00     |
+| 8 leg/arm straps        | $10.00 | 1          | $10.00     |
+| headband strap          | $0.80  | 1          | $0.80      |
+| torso strap             | $0.80  | 1          | $0.80      |
+| Sensor device Case      | $10.00 | 1          | $10.00     |
+| PCB                     | $1.46  | 10         | $14.64     |
+| MOSFET                  | $1.10  | 20         | $21.98     |
+| BJT                     | $0.20  | 10         | $1.95      |
+| Diode                   | $0.15  | 10         | $1.50      |
+| Button                  | $0.13  | 10         | $1.25      |
+| Resistor                | $0.03  | 20         | $0.60      |
+|                         |        |            | $0.00      |
+|                         |        |            | $0.00      |
+|                         |        | Total Cost | $440.51    |
