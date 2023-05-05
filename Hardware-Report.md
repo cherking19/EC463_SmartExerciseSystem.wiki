@@ -4,11 +4,11 @@ The Smart Gym hardware consists of sensor nodes that connect to the phone via Bl
 
 Circuit schematic for Smart Gym Node, including the Arduino Nano 33 BLE, the power control circuit (left), and the haptic motor circuit (right):
 
-## ![Image](./hardware/hw_NANO33BLE/circuit.png)
+## ![Image](https://github.com/cherking19/EC463_SmartExerciseSystem/raw/main/hardware/hw_NANO33BLE/circuit.png)
 
 Assembled sensor node, with Arduino Nano 33 BLE connected to haptic motor and power control circuits via PCB:
 
-## ![pcb_assembled](./hardware/pcb_assembled.png)
+## ![pcb_assembled](https://github.com/cherking19/EC463_SmartExerciseSystem/raw/main/hardware/pcb_assembled.png)
 
 ## Power Control Circuit
 
@@ -30,7 +30,7 @@ The haptic motor circuit uses a BJT transistor, which is modulated by current, r
 To connect the electronics, we used a printed circuit board (PCB) designed in EAGLE, based on our circuit diagram. The board schematic describes the wire connections between our electronic components and the locations of our components on the board. This is a 2-sided PCB, measuring 34.3mm by 49.5mm, and 1.6mm thick. 
 
 PCB Schematic:
-## ![pcb](./hardware/pcb.jpg)
+## ![pcb](https://github.com/cherking19/EC463_SmartExerciseSystem/raw/main/hardware/pcb.jpg)
 
 In the enclosure, the battery will be placed adjacent to the PCB, with the charging port on the same side as the Arduino’s USB port. The battery’s dimensions are 48.5 mm × 26.5 mm × 17.5 mm, so the electronics will fit within a 52mm × 50mm × 30mm enclosure. The haptic motor can be taped along the inside of the enclosure after soldering the electronics. 
 
