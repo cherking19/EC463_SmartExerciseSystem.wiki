@@ -82,3 +82,12 @@ NOTE: In order to use the 5V pin, you must solder the VUSB pad
 |                         |        |            | $0.00      |
 |                         |        |            | $0.00      |
 |                         |        | Total Cost | $440.51    |
+
+## Computer-Aided Design (CAD) of the Enclosure
+
+We 3D printed the enclosure for the nodes of our system. The enclosure consisted of mostly 3 parts: the main case, a base, and a lid. A picture of the enclosure is shown in the image below.
+
+![5464AC7B-DD41-4B2A-A27D-EAC522F258D7](https://user-images.githubusercontent.com/69377428/236658564-2c217de9-4881-4337-b0da-3261e2677f81.jpeg)
+- Image of CAD of Enclosure
+
+From the bottom to the top of the image, the first item is what we refer to as the main case. It has holes for the charging port of the battery and for the port of the Arduino. Also, it has a hole for a switch that we use to turn the node on and off. Next is the base. This is a separate compartment that we designed to give space for a strap to attach the node to the user's body. Finally, the final part is the lid located at the top of the image, and we use it to close the enclosure. We attach it to the main case by using screws at its four corners. Inside the enclosure, we added pieces of sponges to secure all the electronics.
