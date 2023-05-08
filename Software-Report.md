@@ -43,4 +43,33 @@ Within the Settings module, the user can edit their profile and connect to the S
 ### Software Flowchart
 ![Flowchart](https://github.com/cherking19/EC463_SmartExerciseSystem/blob/main/images/software_flowchart.png)
 
+Sure, here it is:
+
+#### Dependencies:
+
+- Flutter: A mobile app SDK for building high-performance, high-fidelity, apps for iOS, Android, web, and desktop from a single codebase. (version `sdk: flutter`)
+- json_annotation: A library for generating JSON serialization/deserialization code. (version `^4.4.0`)
+- shared_preferences: A plugin used for storing key-value pairs on disk. (version `^2.0.8`)
+- flutter_blue: A Bluetooth Low Energy (BLE) plugin for Flutter. (version `^0.8.0`)
+- cupertino_icons: A Flutter package for using Cupertino icons. (version `^1.0.2`)
+- firebase_core: A Flutter plugin for Firebase Core API. (version `^2.3.0`)
+- firebase_auth: A Flutter plugin for Firebase Authentication API. (version `^4.1.3`)
+- cloud_functions: A Flutter plugin for Firebase Cloud Functions API. (version `^4.0.5`)
+- provider: A Flutter package for state management. (version `^6.0.5`)
+- intl: A Flutter package for internationalization. (version `^0.17.0`)
+- tuple: A Dart library for creating and using tuples. (version `^2.0.1`)
+- date_utils: A Dart library for handling date and time operations. (version `^0.2.0`)
+- custom_refresh_indicator: A Flutter package for creating a custom pull-to-refresh widget. (version `^2.0.1`)
+- uuid: A Dart library for generating UUIDs. (version `^3.0.7`)
+- duration: A Dart library for handling durations. (version `^3.0.12`)
+- duration_picker: A Flutter package for picking a duration. (version `^1.1.1`)
+- statistics: A Dart library for statistical analysis. (version `^1.0.23`)
+
+#### Dev Dependencies:
+
+- flutter_test: A Flutter package for testing. (version `sdk: flutter`)
+- build_runner: A package for generating Dart code. (version `^2.1.2`)
+- json_serializable: A package for generating code for JSON serialization/deserialization. (version `^4.1.4`)
+- flutter_lints: A package for recommended linting rules for Flutter. (version `^2.0.0`)
+
 
