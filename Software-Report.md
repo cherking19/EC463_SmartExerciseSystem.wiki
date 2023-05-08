@@ -43,7 +43,6 @@ Within the Settings module, the user can edit their profile and connect to the S
 ### Software Flowchart
 ![Flowchart](https://github.com/cherking19/EC463_SmartExerciseSystem/blob/main/images/software_flowchart.png)
 
-Sure, here it is:
 
 #### Dependencies:
 
