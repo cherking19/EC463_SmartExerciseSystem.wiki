@@ -71,6 +71,8 @@ Within the Settings module, the user can edit their profile and connect to the S
 - json_serializable: A package for generating code for JSON serialization/deserialization. (version `^4.1.4`)
 - flutter_lints: A package for recommended linting rules for Flutter. (version `^2.0.0`)
 
+### Run the Project
+
 #### Cloning the Repository
 * Open your terminal or command prompt.
 * Navigate to the directory where you want to store the project.
@@ -83,3 +85,51 @@ git clone https://github.com/cherking19/EC463_SmartExerciseSystem.git
 * Install Flutter by following the instructions on the official Flutter website: https://flutter.dev/docs/get-started/install
 
 * Install the Flutter and Dart extensions in Visual Studio Code by going to the Extensions tab and searching for "flutter" and "dart". Install the extensions from the official publishers.
+
+* Open the cloned repository by selecting "Open folder" when prompted or by going to File > Open Folder in the Visual Studio Code menu.
+
+* Open a terminal in Visual Studio Code by going to Terminal > New Terminal in the menu or by using the keyboard shortcut (Ctrl + Shift + `).
+
+* In the terminal, navigate to the root directory of the project by entering the command:
+
+* cd EC463_SmartExerciseSystem
+
+* Run the following command to download the required dependencies:
+ flutter pub get
+
+
+#### Android Device:
+   - Enable USB debugging on your Android device. This is typically done by going to Settings > Developer options > USB debugging, and toggling the switch to enable it.
+* Connect your Android device to your computer via USB cable.
+* Run the command `flutter devices` in your terminal to ensure that your device is detected by Flutter.
+* Open your Flutter project in VS Code or Android Studio.
+* In the editor, click on the "Run" button or press "F5" on your keyboard.
+* Select your connected Android device from the list of available devices, and click "Run" or press "F5" again to build and run your app on the device.
+
+#### Android Emulator:
+* Install the Android Emulator using Android Studio or by downloading the Android SDK separately.
+* Open the Android Virtual Device (AVD) Manager from Android Studio or by running the command `avdmanager` in your terminal.
+* Create a new emulator by selecting a device definition and system image, and configure any additional settings as needed.
+* Start the emulator by clicking on the "play" button or running the command `emulator @avd_name` in your terminal, where `avd_name` is the name of your emulator.
+* Run the command `flutter devices` in your terminal to ensure that your emulator is detected by Flutter.
+* Open your Flutter project in VS Code or Android Studio.
+* In the editor, click on the "Run" button or press "F5" on your keyboard.
+* Select your running Android emulator from the list of available devices, and click "Run" or press "F5" again to build and run your app on the emulator.
+
+#### iOS Device:
+* Ensure that your iOS device is running the latest version of iOS.
+* Connect your iOS device to your computer via USB cable.
+* Open Xcode and go to Preferences > Accounts to ensure that your Apple ID is added and selected.
+* In your Xcode project, select your connected iOS device from the list of available devices.
+* Open your Flutter project in VS Code or Android Studio.
+* In the editor, click on the "Run" button or press "F5" on your keyboard.
+* Select your connected iOS device from the list of available devices, and click "Run" or press "F5" again to build and run your app on the device.
+
+#### iOS Simulator:
+* Install Xcode from the App Store.
+* Open Xcode and go to Preferences > Components to download and install the iOS Simulator.
+* Open the iOS Simulator from the Xcode menu by selecting Xcode > Open Developer Tool > Simulator.
+* Run the command `flutter devices` in your terminal to ensure that your simulator is detected by Flutter.
+* Open your Flutter project in VS Code or Android Studio.
+* In the editor, click on the "Run" button or press "F5" on your keyboard.
+* Select your running iOS simulator from the list of available devices, and click "Run" or press "F5" again to build and run your app on the simulator.
