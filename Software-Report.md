@@ -71,4 +71,15 @@ Within the Settings module, the user can edit their profile and connect to the S
 - json_serializable: A package for generating code for JSON serialization/deserialization. (version `^4.1.4`)
 - flutter_lints: A package for recommended linting rules for Flutter. (version `^2.0.0`)
 
+#### Cloning the Repository
+* Open your terminal or command prompt.
+* Navigate to the directory where you want to store the project.
+* Type the following command:
+git clone https://github.com/cherking19/EC463_SmartExerciseSystem.git
 
+#### Set-up
+* Install Visual Studio Code by downloading it from the official website: https://code.visualstudio.com/download
+
+* Install Flutter by following the instructions on the official Flutter website: https://flutter.dev/docs/get-started/install
+
+* Install the Flutter and Dart extensions in Visual Studio Code by going to the Extensions tab and searching for "flutter" and "dart". Install the extensions from the official publishers.
